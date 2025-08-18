@@ -1,19 +1,19 @@
 button {
 background-color: rgb(189, 14, 128);
 border-radius: 10px;}
-main {
+main 
+{
   display: flex;
     gap: 50px;
     background-color: aqua;
     border-color: rgb(142, 23, 120);
     border-style: solid;
     border-width: 2px;
-    gallery: display: flex;
     justify-content: normal;
     align-items: normal-center;
     gap: 5ch;
     flex-wrap: inherit;
-
+}
     .item {
       flex: 1 1 200px;
       background-color: lightgray;
